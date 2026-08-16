@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw downloaded daily CSV files
+data/Puntos_de_calor_Colombia_*.csv
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
