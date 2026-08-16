@@ -1,10 +1,9 @@
-<<<<<<< HEAD
 # ideam-puntos-de-calor
 A simple script to download and analyze the VIIRS hotspots data from IDEAM.
 =======
 # Puntos de Calor en Colombia (IDEAM) 2024 - 2026
 
-Este proyecto descarga y procesa los archivos CSV diarios de **Puntos de Calor** publicados por el **IDEAM** (Instituto de Hidrología, Meteorología y Estudios Ambientales de Colombia) y genera un análisis de la evolución mensual del promedio diario de puntos de calor desde **enero de 2024 hasta agosto de 2026**.
+Este proyecto descarga y procesa los archivos CSV diarios de **Puntos de Calor** publicados por el **IDEAM** y genera un análisis de la evolución mensual del promedio diario de puntos de calor desde **enero de 2024 hasta agosto de 2026**.
 
 ## 📊 Gráfico de Promedio Mensual
 
@@ -14,7 +13,7 @@ Este proyecto descarga y procesa los archivos CSV diarios de **Puntos de Calor**
 
 ## 📈 Tabla de Promedios Mensuales (2024 - 2026)
 
-| Año-Mes | Promedio Diario de Puntos de Calor (Filas/Día) |
+| Año-Mes | Promedio Diario de Puntos de Calor (Puntos en el territorio nacional por día) |
 | :--- | :--- |
 | **2024-01** | **2,582.00** *(Pico máximo 2024)* |
 | **2024-02** | 2,243.28 |
@@ -74,4 +73,3 @@ El script descargará en paralelo los archivos diarios desde la fuente oficial d
 
 - **Fuente oficial**: [IDEAM - Archivos CSV de Puntos de Calor](https://puntosdecalor.ideam.gov.co/archivos-csv/)
 - **Sensores**: VIIRS & MODIS (NASA FIRMS)
->>>>>>> a1920c9 (feat: add heat points download script, monthly aggregation, plot, and README)
